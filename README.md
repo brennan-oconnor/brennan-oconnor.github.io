@@ -3,7 +3,6 @@
 ### Things I read in 2026
 - The Left Hand of Darkness by Ursula K. Le Guin
 - Anna Karenina by Leo Tolstoy, DNF
-September
 - The Autobiography of Red by Anne Carson
 - Extremely Online by Taylor Lorenz
 - Bachelors Anonymous by P.G. Wodehouse
